@@ -1,0 +1,38 @@
+import java.util.Scanner;
+class VehicleServiceTracker {
+    String vehicleNumber;
+    String ownerName;
+    String lastServiceDate;
+    String nextServiceDate;
+    int mileage;
+    public void getDetails() {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter Owner Name:");
+        ownerName = sc.nextLine();
+        System.out.println("Enter Vehicle Number:");
+        vehicleNumber = sc.nextLine();
+        System.out.println("Enter Last Service Date:");
+        lastServiceDate = sc.nextLine();
+        System.out.println("Enter Next Service Date:");
+        nextServiceDate = sc.nextLine();
+        System.out.println("Enter Vehicle Mileage:");
+        mileage = sc.nextInt();
+    }
+    public void displayDetails() {
+        System.out.println("\n--- Vehicle Service Details ---");
+        System.out.println("Owner Name: " + ownerName);
+        System.out.println("Vehicle Number: " + vehicleNumber);
+        System.out.println("Last Service Date: " + lastServiceDate);
+        System.out.println("Next Service Date: " + nextServiceDate);
+        System.out.println("Mileage: " + mileage);
+    }
+    public void serviceReminder() {
+        System.out.println("\nReminder: Your next vehicle service is on " + nextServiceDate);
+    }
+    public static void main(String[] args) {
+VehicleServiceTracker v = new VehicleServiceTracker();
+        v.getDetails();
+        v.displayDetails();
+        v.serviceReminder();
+    }
+}
